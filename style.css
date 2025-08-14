@@ -1,0 +1,49 @@
+html {
+  margin: 0;
+}
+
+body {
+  background-color: #212121;
+  color: #fff;
+  text-align: center;
+  margin: 70px;
+}
+.box {
+  margin: 50px;
+}
+span {
+  display: flex;
+  flex-direction: column;
+}
+h2 span {
+  display: block;
+}
+.canvas {
+  margin: 100px auto 100px;
+  width: 80%;
+  text-align: center;
+}
+
+.button {
+  width: 100px;
+  height: 100px;
+  border: solid black 2px;
+  display: inline-block;
+}
+
+#grey {
+  background: grey;
+}
+
+#white {
+  background: white;
+}
+#orange {
+  background: orange;
+}
+#yellow {
+  background: yellow;
+}
+#purple {
+  background-color: purple;
+}
